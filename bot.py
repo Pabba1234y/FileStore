@@ -58,11 +58,11 @@ class Bot(Client):
                     if not channel[1]:
                         link = "https://t.me/MTJsinhalasub"
                     if not link and not channel[2]:
-                    try:
-                        chat_link = await self.create_chat_invite_link(channel[0], creates_join_request=True)
-                        link = chat_link.invite_link
-                    except Exception:
-                        link = "https://t.me/MTJsinhasub"                   
+                        try:
+                            chat_link = await self.create_chat_invite_link(channel[0], creates_join_request=True)
+                            link = chat_link.invite_link
+                        except Exception:
+                            link = "https://t.me/MTJsinhasub"                   
                         
                     if not channel[1]:
                         self.fsub_dict[channel[0]] = [name, link, False, 0]
