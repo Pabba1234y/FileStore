@@ -57,7 +57,7 @@ class Bot(Client):
                     link = None
                     if not channel[1]:
                         link = "https://t.me/MTJsinhalasub"
-                      if not link and not channel[2]:
+                    if not link and not channel[2]:
                     try:
                         chat_link = await self.create_chat_invite_link(channel[0], creates_join_request=True)
                         link = chat_link.invite_link
