@@ -418,7 +418,7 @@ def convert_time(duration_seconds: int) -> str:
 #.........Auto Delete Functions.......#
 #===============================================================#
 
-DEL_MSG = """<b>This File is deleting automatically in <a href="https://t.me/{username}">{time}</a>.. Forward in your Saved Messages..!</b>"""
+DEL_MSG = """<b>මෙම පණිවිඩය තව තප්පර 60කින් මැකී යනු ඇත.<a href="https://t.me/{username}">{time}</a>.. Saved Masseges වලට ෆොර්වර්ඩ් කරගන්න...!</b>"""
 
 #Function for provide auto delete notification message
 async def auto_del_notification(bot_username, msg, delay_time, transfer): 
